@@ -14,15 +14,16 @@
   <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
   <img src="https://img.shields.io/badge/SwiftUI%20%26%20AppKit-1D6FE8?style=for-the-badge" alt="SwiftUI & AppKit" />
   <img src="https://img.shields.io/badge/Apple%20Silicon-1C1E24?style=for-the-badge&logo=apple&logoColor=white" alt="Apple Silicon" />
+  <img src="https://img.shields.io/badge/Freeware-Closed%20Source-2E3440?style=for-the-badge" alt="Freeware Closed Source" />
 </p>
 
 ---
 
 ### 🇬🇧 About
-Independent macOS developer at **SubZeroMac** crafting lightweight, fast, and minimalist native apps and utilities in pure **Swift**, **SwiftUI**, and **AppKit** - zero bloat, low memory footprint, and attention to every detail. More macOS tools and releases are on the way.
+Independent macOS developer at **SubZeroMac** crafting lightweight, fast, and minimalist native apps and utilities in pure **Swift**, **SwiftUI**, and **AppKit** - zero bloat, low memory footprint, and attention to every detail. All apps are distributed as free closed-source macOS releases (All Rights Reserved). More macOS tools and releases are on the way.
 
 ### 🇷🇺 О проекте
-**SubZeroMac** - независимая разработка лёгких, быстрых и удобных нативных программ и утилит для **macOS** на **Swift**, **SwiftUI** и **AppKit**. Главный принцип - мгновенный отклик, минимум нагрузки на систему и чистый классический дизайн без лишнего шума. Впереди ещё много новых программ и полезных инструментов.
+**SubZeroMac** - независимая разработка лёгких, быстрых и удобных нативных программ и утилит для **macOS** на **Swift**, **SwiftUI** и **AppKit**. Главный принцип - мгновенный отклик, минимум нагрузки на систему и чистый классический дизайн без лишнего шума. Все программы распространяются бесплатно в готовом виде (закрытый исходный код, все права защищены). Впереди ещё много новых программ и полезных инструментов.
 
 ---
 
@@ -34,5 +35,5 @@ Independent macOS developer at **SubZeroMac** crafting lightweight, fast, and mi
 ---
 
 <p align="center">
-  <sub>❄️ Built with precision for macOS • SubZeroMac</sub>
+  <sub>❄️ © 2026 SubZeroMac • All Rights Reserved</sub>
 </p>
