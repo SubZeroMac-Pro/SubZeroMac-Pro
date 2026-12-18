@@ -19,17 +19,17 @@
 ---
 
 ### 🇬🇧 About
-Independent macOS developer focused on crafting minimalist, blazing-fast native desktop software written in pure **Swift**, **SwiftUI**, and **AppKit** — zero bloat, low memory footprint, and attention to every pixel.
+Independent macOS developer crafting lightweight, fast, and minimalist native apps and utilities in pure **Swift**, **SwiftUI**, and **AppKit** - zero bloat, low memory footprint, and attention to every detail. More macOS tools and releases are on the way.
 
-### 🇷🇺 О студии
-Независимая разработка нативных программ для **macOS** на **Swift**, **SwiftUI** и **AppKit**. Главный принцип — лёгкость, мгновенный отклик, минимум нагрузки на систему и аккуратный классический дизайн без лишнего шума.
+### 🇷🇺 О проекте
+Независимая разработка лёгких, быстрых и удобных нативных программ и утилит для **macOS** на **Swift**, **SwiftUI** и **AppKit**. Главный принцип - мгновенный отклик, минимум нагрузки на систему и чистый классический дизайн без лишнего шума. Впереди ещё много новых программ и полезных инструментов.
 
 ---
 
-### 🎧 Featured Project / Главный проект
+### 🚀 Projects / Проекты
 
-* **[Гармония (Harmony)](https://github.com/SubZeroMac-Pro/Harmony)** — A lightweight native macOS audio player supporting **MP3, FLAC, M4A, AAC, WAV, AIFF, and ALAC** with a live spectrum analyzer, multi-playlist tabs, favorites, and zero-bloat performance.
-  *(Лёгкий нативный аудиоплеер для macOS с живым анализатором спектра, вкладками плейлистов, избранным и поддержкой Lossless-форматов.)*
+* **[Гармония (Harmony)](https://github.com/SubZeroMac-Pro/Harmony)** - First release: a lightweight native macOS audio player supporting **MP3, FLAC, M4A, AAC, WAV, AIFF, and ALAC** with a live spectrum analyzer, multi-playlist tabs, favorites, and low resource usage.
+  *(Первый проект: лёгкий нативный аудиоплеер для macOS с живым анализатором спектра, вкладками плейлистов, избранным и поддержкой Lossless-форматов.)*
 
 ---
 
