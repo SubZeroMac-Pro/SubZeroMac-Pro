@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./2.jpg" alt="SubZeroMac-Pro Banner" width="100%" />
+  <img src="./banner.jpg" alt="SubZeroMac-Pro Banner" width="100%" />
 </p>
 
 <h1 align="center">❄️ SubZeroMac-Pro</h1>
@@ -19,16 +19,16 @@
 ---
 
 ### 🇬🇧 About
-Independent macOS developer focused on crafting minimalist, blazing-fast native desktop software written in pure **Swift**, **SwiftUI**, and **AppKit** - zero bloat, low memory footprint, and attention to every pixel.
+Independent macOS developer focused on crafting minimalist, blazing-fast native desktop software written in pure **Swift**, **SwiftUI**, and **AppKit** — zero bloat, low memory footprint, and attention to every pixel.
 
 ### 🇷🇺 О студии
-Независимая разработка нативных программ для **macOS** на **Swift**, **SwiftUI** и **AppKit**. Главный принцип - лёгкость, мгновенный отклик, минимум нагрузки на систему и аккуратный классический дизайн без лишнего шума.
+Независимая разработка нативных программ для **macOS** на **Swift**, **SwiftUI** и **AppKit**. Главный принцип — лёгкость, мгновенный отклик, минимум нагрузки на систему и аккуратный классический дизайн без лишнего шума.
 
 ---
 
 ### 🎧 Featured Project / Главный проект
 
-* **[Гармония (Harmony)](https://github.com/SubZeroMac-Pro/Harmony)** - A lightweight native macOS audio player supporting **MP3, FLAC, M4A, AAC, WAV, AIFF, and ALAC** with a live spectrum analyzer, multi-playlist tabs, favorites, and zero-bloat performance.
+* **[Гармония (Harmony)](https://github.com/SubZeroMac-Pro/Harmony)** — A lightweight native macOS audio player supporting **MP3, FLAC, M4A, AAC, WAV, AIFF, and ALAC** with a live spectrum analyzer, multi-playlist tabs, favorites, and zero-bloat performance.
   *(Лёгкий нативный аудиоплеер для macOS с живым анализатором спектра, вкладками плейлистов, избранным и поддержкой Lossless-форматов.)*
 
 ---
