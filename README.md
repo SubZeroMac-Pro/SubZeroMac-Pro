@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./banner.jpg" alt="SubZeroMac-Pro Banner" width="100%" />
+  <img src="./banner.jpg" alt="SubZeroMac Banner" width="100%" />
 </p>
 
-<h1 align="center">❄️ SubZeroMac-Pro</h1>
+<h1 align="center">❄️ SubZeroMac</h1>
 
 <p align="center">
   <strong>Lightweight, fast, and clean native applications for macOS</strong><br/>
@@ -19,10 +19,10 @@
 ---
 
 ### 🇬🇧 About
-Independent macOS developer crafting lightweight, fast, and minimalist native apps and utilities in pure **Swift**, **SwiftUI**, and **AppKit** - zero bloat, low memory footprint, and attention to every detail. More macOS tools and releases are on the way.
+Independent macOS developer at **SubZeroMac** crafting lightweight, fast, and minimalist native apps and utilities in pure **Swift**, **SwiftUI**, and **AppKit** - zero bloat, low memory footprint, and attention to every detail. More macOS tools and releases are on the way.
 
 ### 🇷🇺 О проекте
-Независимая разработка лёгких, быстрых и удобных нативных программ и утилит для **macOS** на **Swift**, **SwiftUI** и **AppKit**. Главный принцип - мгновенный отклик, минимум нагрузки на систему и чистый классический дизайн без лишнего шума. Впереди ещё много новых программ и полезных инструментов.
+**SubZeroMac** - независимая разработка лёгких, быстрых и удобных нативных программ и утилит для **macOS** на **Swift**, **SwiftUI** и **AppKit**. Главный принцип - мгновенный отклик, минимум нагрузки на систему и чистый классический дизайн без лишнего шума. Впереди ещё много новых программ и полезных инструментов.
 
 ---
 
@@ -34,5 +34,5 @@ Independent macOS developer crafting lightweight, fast, and minimalist native ap
 ---
 
 <p align="center">
-  <sub>❄️ Built with precision for macOS • SubZeroMac-Pro</sub>
+  <sub>❄️ Built with precision for macOS • SubZeroMac</sub>
 </p>
