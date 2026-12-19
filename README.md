@@ -1,28 +1,28 @@
 <div align="center">
 
-<img src="banner.jpg" alt="SubZeroMac Banner" width="100%">
+<img src="banner.jpg" alt="SubZeroMac" width="100%">
 
-# SubZeroMac
+<h1>SubZeroMac</h1>
 
-**Indie macOS Developer • Swift, SwiftUI & AppKit**  
-Разработчик нативных и лёгких приложений для macOS
+<p>Независимая разработка нативных приложений для macOS</p>
 
-![macOS](https://img.shields.io/badge/macOS-13_Ventura_%26_Newer-007AFF?style=for-the-badge&logo=apple&logoColor=white)
-![Universal](https://img.shields.io/badge/Apple_Silicon_%26_Intel-Universal_Binary-111111?style=for-the-badge&logo=apple&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-SwiftUI_%26_AppKit-F05138?style=for-the-badge&logo=swift&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/macOS-13_Ventura%2B-1f242d?style=flat-square&logo=apple&logoColor=white" alt="macOS 13 Ventura+">
+  <img src="https://img.shields.io/badge/Universal_Binary-Apple_Silicon_%7C_Intel-0e63c9?style=flat-square&logo=apple&logoColor=white" alt="Universal Binary: Apple Silicon и Intel">
+  <img src="https://img.shields.io/badge/Swift-SwiftUI_%7C_AppKit-1f242d?style=flat-square&logo=swift&logoColor=white" alt="Swift, SwiftUI, AppKit">
+</p>
 
 </div>
 
 ---
 
-### 🚀 Featured Project / Главный проект
+### Проекты
 
-- 🎧 **[Гармония (Harmony)](https://github.com/SubZeroMac-Pro/Harmony)** - Fast, lightweight native audio player for **macOS 13 Ventura and all newer macOS versions** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1-M4 & Intel)**, featuring **3 live languages (EN / UK / RU)**, **3 themes**, **10 real-time audio spectrum visualizers**, **MP3, FLAC, M4A, AAC, WAV, AIFF, ALAC**, multi-tab playlists, smart duplicate protection, and silent auto-updates.  
-  *(Быстрый нативный аудиоплеер для macOS 13 Ventura и всех более новых версий macOS с поддержкой Lossless-форматов, 3 языков на лету, 3 тем и 10 звуковых анализаторов.)*
-
-  👉 [**Download Harmony v1.0 (.DMG)**](https://github.com/SubZeroMac-Pro/Harmony/releases/latest)
+* **[Harmony (Гармония)](https://github.com/SubZeroMac-Pro/Harmony)** — лёгкий нативный аудиоплеер для macOS 13 Ventura и выше (`Universal Binary`: Apple Silicon и Intel). Поддержка Lossless-форматов (`FLAC`, `ALAC`, `WAV`, `AIFF`, `MP3`, `M4A`, `AAC`, `MP4`, `CAF`) и плейлистов `M3U`/`M3U8`, 3 языка интерфейса без перезапуска, 3 цветовые темы, 10 FFT-анализаторов спектра, вкладки плейлистов, защита от дублей и тихие обновления. — [Скачать v1.0 (.dmg)](https://github.com/SubZeroMac-Pro/Harmony/releases/latest)
 
 ---
 
-### 💖 Support & Contact / Поддержка и связь
-📧 Email / PayPal: **`infiniti.enterprise@outlook.com`**
+### Поддержка и обратная связь
+
+* Email / PayPal: `infiniti.enterprise@outlook.com`
+* Ошибки и предложения: через вкладку **Issues** в репозитории нужного проекта.
