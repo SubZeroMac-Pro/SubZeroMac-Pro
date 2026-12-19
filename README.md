@@ -18,7 +18,7 @@
 
 ### Проекты
 
-* **[Harmony (Гармония)](https://github.com/SubZeroMac-Pro/Harmony)** — лёгкий нативный аудиоплеер для macOS 13 Ventura и выше (`Universal Binary`: Apple Silicon и Intel). Поддержка Lossless-форматов (`FLAC`, `ALAC`, `WAV`, `AIFF`, `MP3`, `M4A`, `AAC`, `MP4`, `CAF`) и плейлистов `M3U`/`M3U8`, 3 языка интерфейса без перезапуска, 3 цветовые темы, 10 FFT-анализаторов спектра, вкладки плейлистов, защита от дублей и тихие обновления. — [Скачать v1.0 (.dmg)](https://github.com/SubZeroMac-Pro/Harmony/releases/latest)
+* **[Harmony (Гармония)](https://github.com/SubZeroMac-Pro/Harmony)** - лёгкий нативный аудиоплеер для macOS 13 Ventura и выше (`Universal Binary`: Apple Silicon и Intel). Поддержка Lossless-форматов (`FLAC`, `ALAC`, `WAV`, `AIFF`, `MP3`, `M4A`, `AAC`, `MP4`, `CAF`) и плейлистов `M3U`/`M3U8`, 3 языка интерфейса без перезапуска, 3 цветовые темы, 10 FFT-анализаторов спектра, вкладки плейлистов, защита от дублей и тихие обновления. - [Скачать v1.0 (.dmg)](https://github.com/SubZeroMac-Pro/Harmony/releases/latest)
 
 ---
 
